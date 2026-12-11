@@ -1,0 +1,12 @@
+# Stasis configuration. This file is embedded in the exe at build time. A copy named
+# config.toml placed next to Stasis.exe overrides it (optional).
+
+# Any running process whose exe name starts with this prefix and ends with ".exe"
+# is a candidate (case-insensitive): Discord.exe, DiscordPTB.exe, DiscordCanary.exe ...
+target_prefix = "discord"
+
+# Exact exe names (case-insensitive) that should also match, e.g. ["Vesktop.exe"].
+extra_names = []
+
+# Seconds the console window stays open (Phase 1) before moving to the tray.
+delay = 5
