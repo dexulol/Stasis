@@ -33,7 +33,7 @@ Thread suspension only: no DLL injection, no memory patching, no changes to Disc
    `Thread Valid : No` is shown.
 3. The console closes and the tool moves to the system tray. Tray menu: **Status**,
    **Pause/Resume watching**, **Run at startup** (HKCU Run key), **Exit**. Hovering the tray icon
-   shows a one-line summary: `Suspended 1 thread (PID 12345)`, `Waiting for Discord` or `Paused`. Hovering the tray icon\r\n   shows a one-line summary, e.g. `Suspended 1 thread (PID 12345)`, `Waiting for Discord` or `Paused`.
+   shows a one-line summary: `Suspended 1 thread (PID 12345)`, `Waiting for Discord` or `Paused`.
 4. When the locked Discord process exits, the tool waits for a new matching process, locks onto
    it and shows a balloon: "Locked onto Discord (PID X)".
 5. Every 5 minutes the tool checks that its threads are still suspended and suspends them
